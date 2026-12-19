@@ -1,0 +1,17 @@
+Bundled Fonts Attribution & Licenses
+====================================
+
+All variable fonts bundled in this directory are used strictly for offline
+deterministic rendering of repository documentation graphics via Playwright.
+
+1. Sora (sora-latin-wght.woff2)
+   Source: Google Fonts / Sora (Jonathan Barnbrook & Julian Moncada)
+   License: SIL Open Font License 1.1 (OFL-1.1)
+
+2. Geist Sans (geist-latin-wght.woff2)
+   Source: Vercel Geist Font (https://vercel.com/font)
+   License: SIL Open Font License 1.1 (OFL-1.1)
+
+3. Geist Mono (geist-mono-latin-wght.woff2)
+   Source: Vercel Geist Font / @fontsource-variable/geist-mono
+   License: SIL Open Font License 1.1 (OFL-1.1)
